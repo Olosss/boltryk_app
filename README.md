@@ -1,16 +1,22 @@
-# boltryk_app
+# boltryk.com
 
-A new Flutter project.
+Personal/company website of Aleksander Bołtryk.
 
-## Getting Started
+## Stack
 
-This project is a starting point for a Flutter application.
+Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · pnpm.
 
-A few resources to get you started if this is your first Flutter project:
+Hosted on GitHub Pages under the custom domain [boltryk.com](https://boltryk.com). Deployment is automated via GitHub Actions (`.github/workflows/deploy.yml`) on every push to `main`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Local development
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+pnpm install
+pnpm dev       # dev server, http://localhost:3000
+pnpm build     # static export to out/
+pnpm lint
+```
+
+## Deploy
+
+Automatic on push to `main`. The workflow builds `out/` and uploads it as a Pages artifact. The custom domain is preserved via `public/CNAME`.
