@@ -60,16 +60,7 @@ export default defineConfig([
         "warn",
         {
           markupOnly: true,
-          ignoreAttribute: [
-            "aria-label",
-            "alt",
-            "data-testid",
-            "className",
-            "href",
-            "src",
-            "id",
-            "role",
-          ],
+          ignoreAttribute: ["aria-label", "data-testid", "className", "href", "src", "id", "role"],
         },
       ],
     },
@@ -83,7 +74,8 @@ export default defineConfig([
       "vitest.config.ts",
       "commitlint.config.ts",
       "knip.config.ts",
-      "*.config.{ts,js,mjs,cjs}",
+      "postcss.config.mjs",
+      "eslint.config.ts",
     ],
     rules: {
       "import-x/no-default-export": "off",
