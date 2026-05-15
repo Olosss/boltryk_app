@@ -60,7 +60,16 @@ export default defineConfig([
         "warn",
         {
           markupOnly: true,
-          ignoreAttribute: ["aria-label", "alt", "data-testid", "className", "href", "src", "id", "role"],
+          ignoreAttribute: [
+            "aria-label",
+            "alt",
+            "data-testid",
+            "className",
+            "href",
+            "src",
+            "id",
+            "role",
+          ],
         },
       ],
     },
@@ -78,6 +87,7 @@ export default defineConfig([
     ],
     rules: {
       "import-x/no-default-export": "off",
+      "jsdoc/require-jsdoc": "off",
     },
   },
   globalIgnores([
