@@ -79,6 +79,7 @@ boltryk_app/
 ```
 
 Files **deleted** by this plan:
+
 - `eslint.config.mjs` (replaced by `eslint.config.ts`)
 - `src/app/page.tsx` (moved to `src/app/[locale]/page.tsx`)
 - `src/app/globals.css` is **kept** (root layout still imports it)
@@ -87,39 +88,39 @@ Files **deleted** by this plan:
 
 ## Task list summary
 
-| # | Task | Key file |
-|---|---|---|
-| 1 | Pin Node 22 | `.nvmrc`, `package.json` |
-| 2 | Strict TypeScript extras | `tsconfig.json` |
-| 3 | Prettier 3 + Tailwind sort plugin | `.prettierrc.json` |
-| 4 | ESLint 9 flat config rewrite | `eslint.config.ts` |
-| 5 | pnpm scripts | `package.json` |
-| 6 | lefthook setup | `lefthook.yml` |
-| 7 | commitlint setup | `commitlint.config.ts` |
-| 8 | Vitest base setup | `vitest.config.ts` |
-| 9 | Playwright + axe setup | `playwright.config.ts` |
-| 10 | Knip config | `knip.config.ts` |
-| 11 | dependency-cruiser config | `.dependency-cruiser.cjs` |
-| 12 | Install next-intl + zod + plugin | `next.config.ts`, `package.json` |
-| 13 | i18n routing/request/navigation | `src/i18n/*` |
-| 14 | Messages + i18n.d.ts | `src/i18n/messages/*.json`, `src/types/i18n.d.ts` |
-| 15 | middleware.ts | `src/middleware.ts` |
-| 16 | Migrate `src/app` → `[locale]` | `src/app/[locale]/*` |
-| 17 | i18n key parity test | `src/i18n/key-parity.test.ts` |
-| 18 | Content zod schemas | `src/types/content.ts` |
-| 19 | CI workflow | `.github/workflows/ci.yml` |
-| 20 | Renovate config | `.renovaterc.json` |
-| 21 | PR template | `.github/pull_request_template.md` |
-| 22 | AGENTS.md | `AGENTS.md` |
-| 23 | CLAUDE.md shim | `CLAUDE.md` |
-| 24 | docs/conventions index + commits + naming | `docs/conventions/{index,commits,naming}.md` |
-| 25 | docs/conventions file-organization + code-style | `docs/conventions/{file-organization,code-style}.md` |
-| 26 | docs/conventions i18n + testing | `docs/conventions/{i18n,testing}.md` |
-| 27 | docs/conventions documentation + dependencies + workflow | `docs/conventions/{documentation,dependencies,workflow}.md` |
-| 28 | docs/adr TEMPLATE + 0001 | `docs/adr/{TEMPLATE,0001-record-architecture-decisions}.md` |
-| 29 | docs/adr 0002–0007 | `docs/adr/000{2-7}-*.md` |
-| 30 | docs/adr 0008–0014 | `docs/adr/00{08-14}-*.md` |
-| 31 | End-to-end `pnpm ci` verification | (no new files) |
+| #   | Task                                                     | Key file                                                    |
+| --- | -------------------------------------------------------- | ----------------------------------------------------------- |
+| 1   | Pin Node 22                                              | `.nvmrc`, `package.json`                                    |
+| 2   | Strict TypeScript extras                                 | `tsconfig.json`                                             |
+| 3   | Prettier 3 + Tailwind sort plugin                        | `.prettierrc.json`                                          |
+| 4   | ESLint 9 flat config rewrite                             | `eslint.config.ts`                                          |
+| 5   | pnpm scripts                                             | `package.json`                                              |
+| 6   | lefthook setup                                           | `lefthook.yml`                                              |
+| 7   | commitlint setup                                         | `commitlint.config.ts`                                      |
+| 8   | Vitest base setup                                        | `vitest.config.ts`                                          |
+| 9   | Playwright + axe setup                                   | `playwright.config.ts`                                      |
+| 10  | Knip config                                              | `knip.config.ts`                                            |
+| 11  | dependency-cruiser config                                | `.dependency-cruiser.cjs`                                   |
+| 12  | Install next-intl + zod + plugin                         | `next.config.ts`, `package.json`                            |
+| 13  | i18n routing/request/navigation                          | `src/i18n/*`                                                |
+| 14  | Messages + i18n.d.ts                                     | `src/i18n/messages/*.json`, `src/types/i18n.d.ts`           |
+| 15  | middleware.ts                                            | `src/middleware.ts`                                         |
+| 16  | Migrate `src/app` → `[locale]`                           | `src/app/[locale]/*`                                        |
+| 17  | i18n key parity test                                     | `src/i18n/key-parity.test.ts`                               |
+| 18  | Content zod schemas                                      | `src/types/content.ts`                                      |
+| 19  | CI workflow                                              | `.github/workflows/ci.yml`                                  |
+| 20  | Renovate config                                          | `.renovaterc.json`                                          |
+| 21  | PR template                                              | `.github/pull_request_template.md`                          |
+| 22  | AGENTS.md                                                | `AGENTS.md`                                                 |
+| 23  | CLAUDE.md shim                                           | `CLAUDE.md`                                                 |
+| 24  | docs/conventions index + commits + naming                | `docs/conventions/{index,commits,naming}.md`                |
+| 25  | docs/conventions file-organization + code-style          | `docs/conventions/{file-organization,code-style}.md`        |
+| 26  | docs/conventions i18n + testing                          | `docs/conventions/{i18n,testing}.md`                        |
+| 27  | docs/conventions documentation + dependencies + workflow | `docs/conventions/{documentation,dependencies,workflow}.md` |
+| 28  | docs/adr TEMPLATE + 0001                                 | `docs/adr/{TEMPLATE,0001-record-architecture-decisions}.md` |
+| 29  | docs/adr 0002–0007                                       | `docs/adr/000{2-7}-*.md`                                    |
+| 30  | docs/adr 0008–0014                                       | `docs/adr/00{08-14}-*.md`                                   |
+| 31  | End-to-end `pnpm ci` verification                        | (no new files)                                              |
 
 Each task ends with a commit. Conventional Commits, English, no `Co-Authored-By` trailer (per memory: `feedback-english-everywhere`).
 
@@ -130,6 +131,7 @@ Each task ends with a commit. Conventional Commits, English, no `Co-Authored-By`
 ### Task 1: Pin Node 22
 
 **Files:**
+
 - Create: `.nvmrc`
 - Modify: `package.json` (add `engines.node`)
 
@@ -166,6 +168,7 @@ git commit -m "build: pin Node 22 via .nvmrc and engines field"
 ### Task 2: Strict TypeScript extras
 
 **Files:**
+
 - Modify: `tsconfig.json`
 
 - [ ] **Step 1: Add strict flags to `tsconfig.json`**
@@ -216,6 +219,7 @@ git commit -m "build(ts): enable strict compiler flags"
 ### Task 3: Prettier 3 + Tailwind sort plugin
 
 **Files:**
+
 - Create: `.prettierrc.json`
 - Create: `.prettierignore`
 - Modify: `package.json` (devDeps added by install)
@@ -276,6 +280,7 @@ If prettier-formatted any source files, include them in this commit.
 ### Task 4: ESLint 9 flat config rewrite
 
 **Files:**
+
 - Delete: `eslint.config.mjs`
 - Create: `eslint.config.ts`
 - Modify: `package.json` (devDeps)
@@ -283,6 +288,7 @@ If prettier-formatted any source files, include them in this commit.
 - [ ] **Step 1: Install plugins**
 
 Run:
+
 ```bash
 pnpm add -D typescript-eslint@^8 eslint-plugin-import-x@^4 eslint-plugin-unicorn@^56 eslint-plugin-jsdoc@^50 eslint-plugin-i18next@^6 eslint-config-prettier@^9 jiti@^2
 ```
@@ -360,7 +366,16 @@ export default defineConfig([
         "warn",
         {
           markupOnly: true,
-          ignoreAttribute: ["aria-label", "alt", "data-testid", "className", "href", "src", "id", "role"],
+          ignoreAttribute: [
+            "aria-label",
+            "alt",
+            "data-testid",
+            "className",
+            "href",
+            "src",
+            "id",
+            "role",
+          ],
         },
       ],
     },
@@ -411,6 +426,7 @@ git commit -m "build(eslint): migrate to flat TS config with strict plugins"
 ### Task 5: pnpm scripts in `package.json`
 
 **Files:**
+
 - Modify: `package.json`
 
 - [ ] **Step 1: Replace `scripts` block in `package.json`**
@@ -437,6 +453,7 @@ git commit -m "build(eslint): migrate to flat TS config with strict plugins"
 - [ ] **Step 2: Verify scripts that should work right now**
 
 Run sequentially:
+
 ```bash
 pnpm lint
 pnpm format:check
@@ -458,6 +475,7 @@ git commit -m "build(scripts): add lint, typecheck, format, test, ci scripts"
 ### Task 6: lefthook setup
 
 **Files:**
+
 - Create: `lefthook.yml`
 - Modify: `package.json` (devDep)
 
@@ -502,6 +520,7 @@ git add scratch.ts
 ```
 
 Then attempt commit:
+
 ```bash
 git commit -m "this will be checked"
 ```
@@ -526,6 +545,7 @@ git commit --no-verify -m "build(hooks): add lefthook pre-commit and commit-msg 
 ### Task 7: commitlint setup
 
 **Files:**
+
 - Create: `commitlint.config.ts`
 - Modify: `package.json` (devDeps)
 
@@ -544,7 +564,19 @@ const config: UserConfig = {
     "type-enum": [
       2,
       "always",
-      ["feat", "fix", "docs", "style", "refactor", "perf", "test", "build", "ci", "chore", "revert"],
+      [
+        "feat",
+        "fix",
+        "docs",
+        "style",
+        "refactor",
+        "perf",
+        "test",
+        "build",
+        "ci",
+        "chore",
+        "revert",
+      ],
     ],
     "subject-case": [2, "always", "lower-case"],
     "header-max-length": [2, "always", 100],
@@ -577,6 +609,7 @@ The lefthook commit-msg hook will run commitlint on this commit message — it m
 ### Task 8: Vitest base setup
 
 **Files:**
+
 - Create: `vitest.config.ts`
 - Create: `src/lib/.gitkeep`
 - Modify: `package.json` (devDeps)
@@ -631,6 +664,7 @@ git commit -m "build(test): add Vitest 2 base setup"
 ### Task 9: Playwright + axe setup
 
 **Files:**
+
 - Create: `playwright.config.ts`
 - Create: `e2e/.gitkeep`
 - Modify: `.gitignore`
@@ -704,6 +738,7 @@ The actual smoke test (`e2e/smoke.spec.ts`) is written after `[locale]` routing 
 ### Task 10: Knip config
 
 **Files:**
+
 - Create: `knip.config.ts`
 - Modify: `package.json` (devDep)
 
@@ -757,6 +792,7 @@ git commit -m "build(knip): add unused-export detection"
 ### Task 11: dependency-cruiser config
 
 **Files:**
+
 - Create: `.dependency-cruiser.cjs`
 - Modify: `package.json` (devDep)
 
@@ -841,6 +877,7 @@ git commit -m "build(deps): add dependency-cruiser architecture rules"
 ### Task 12: Install next-intl + zod + plugin
 
 **Files:**
+
 - Modify: `package.json`
 - Modify: `next.config.ts`
 
@@ -888,6 +925,7 @@ The repo is intentionally in a broken-build state for one commit. Task 13 fixes 
 ### Task 13: i18n routing/request/navigation
 
 **Files:**
+
 - Create: `src/i18n/routing.ts`
 - Create: `src/i18n/request.ts`
 - Create: `src/i18n/navigation.ts`
@@ -917,7 +955,9 @@ import { routing } from "./routing";
 export default getRequestConfig(async ({ requestLocale }) => {
   const requested = await requestLocale;
   const locale = hasLocale(routing.locales, requested) ? requested : routing.defaultLocale;
-  const messages = (await import(`./messages/${locale}.json`)) as { default: Record<string, unknown> };
+  const messages = (await import(`./messages/${locale}.json`)) as {
+    default: Record<string, unknown>;
+  };
   return { locale, messages: messages.default };
 });
 ```
@@ -949,6 +989,7 @@ git commit -m "feat(i18n): add routing, request loader, and navigation helpers"
 ### Task 14: Messages + i18n.d.ts type augmentation
 
 **Files:**
+
 - Create: `src/i18n/messages/pl.json`
 - Create: `src/i18n/messages/en.json`
 - Create: `src/types/i18n.d.ts`
@@ -1012,6 +1053,7 @@ git commit -m "feat(i18n): add PL/EN message dictionaries and typed IntlMessages
 ### Task 15: middleware.ts
 
 **Files:**
+
 - Create: `src/middleware.ts`
 
 - [ ] **Step 1: Create `src/middleware.ts`**
@@ -1047,6 +1089,7 @@ git commit -m "feat(i18n): add next-intl middleware for locale routing"
 ### Task 16: Migrate `src/app` → `src/app/[locale]`
 
 **Files:**
+
 - Modify: `src/app/layout.tsx` (root, minimal)
 - Create: `src/app/[locale]/layout.tsx`
 - Create: `src/app/[locale]/page.tsx`
@@ -1198,10 +1241,12 @@ for (const route of routes) {
 
 Run: `pnpm build`
 Expected: SUCCESS. Output should include:
+
 - `out/index.html` (PL home, default locale, no prefix)
 - `out/en/index.html` (EN home)
 
 Verify:
+
 ```bash
 ls out/index.html out/en/index.html
 ```
@@ -1231,6 +1276,7 @@ git commit -m "feat(i18n): migrate routes to [locale] segment with PL/EN"
 ### Task 17: i18n key parity test
 
 **Files:**
+
 - Create: `src/i18n/key-parity.test.ts`
 
 - [ ] **Step 1: Create `src/i18n/key-parity.test.ts`**
@@ -1286,6 +1332,7 @@ git commit -m "test(i18n): assert pl.json and en.json key parity"
 ### Task 18: Content zod schemas
 
 **Files:**
+
 - Create: `src/types/content.ts`
 - Create: `src/content/.gitkeep`
 - Create: `src/components/.gitkeep`
@@ -1355,6 +1402,7 @@ git commit -m "feat(content): add zod schemas for Project, Service, Skill, Socia
 ### Task 19: CI workflow
 
 **Files:**
+
 - Create: `.github/workflows/ci.yml`
 
 - [ ] **Step 1: Create `.github/workflows/ci.yml`**
@@ -1477,6 +1525,7 @@ After push, branch protection on `main` should require these checks. That's a on
 ### Task 20: Renovate config
 
 **Files:**
+
 - Create: `.renovaterc.json`
 
 - [ ] **Step 1: Create `.renovaterc.json`**
@@ -1530,6 +1579,7 @@ Renovate dashboard PR appears after first push to `main` (requires Renovate app 
 ### Task 21: PR template
 
 **Files:**
+
 - Create: `.github/pull_request_template.md`
 
 - [ ] **Step 1: Create `.github/pull_request_template.md`**
@@ -1540,9 +1590,11 @@ Renovate dashboard PR appears after first push to `main` (requires Renovate app 
 <!-- 1-3 sentences: what changes, why now. -->
 
 ## Changes
+
 -
 
 ## Agent checklist
+
 - [ ] CI green (lint, typecheck, test, build, e2e, commitlint)
 - [ ] `docs/conventions/` updated if a convention changed
 - [ ] `docs/adr/` entry added if a new dependency, framework, or convention was introduced
@@ -1565,6 +1617,7 @@ git commit -m "ci(github): add PR template with agent checklist"
 ### Task 22: AGENTS.md
 
 **Files:**
+
 - Create: `AGENTS.md`
 
 - [ ] **Step 1: Create `AGENTS.md`**
@@ -1582,42 +1635,42 @@ Personal portfolio site for Aleksander Bołtryk, freelance software engineer. De
 
 ## Stack
 
-| | Version |
-|---|---|
-| Node | 22 LTS (pinned via `.nvmrc` and `engines`) |
-| pnpm | 9.15.x (pinned via `packageManager` + Corepack) |
-| Next.js | 16 (App Router, `output: "export"`) |
-| React | 19 |
-| TypeScript | 5.9, strict + `noUncheckedIndexedAccess` |
-| Tailwind | 4 |
-| next-intl | 3 (PL default + EN, `localePrefix: "as-needed"`) |
-| ESLint | 9 flat config |
-| Prettier | 3 + `prettier-plugin-tailwindcss` |
-| Vitest | 2 (unit) |
-| Playwright | 1 + `@axe-core/playwright` (e2e smoke + a11y) |
-| lefthook | latest (pre-commit + commit-msg) |
-| Knip + dependency-cruiser | latest (quality guards) |
-| Renovate | hosted (dependency updates) |
+|                           | Version                                          |
+| ------------------------- | ------------------------------------------------ |
+| Node                      | 22 LTS (pinned via `.nvmrc` and `engines`)       |
+| pnpm                      | 9.15.x (pinned via `packageManager` + Corepack)  |
+| Next.js                   | 16 (App Router, `output: "export"`)              |
+| React                     | 19                                               |
+| TypeScript                | 5.9, strict + `noUncheckedIndexedAccess`         |
+| Tailwind                  | 4                                                |
+| next-intl                 | 3 (PL default + EN, `localePrefix: "as-needed"`) |
+| ESLint                    | 9 flat config                                    |
+| Prettier                  | 3 + `prettier-plugin-tailwindcss`                |
+| Vitest                    | 2 (unit)                                         |
+| Playwright                | 1 + `@axe-core/playwright` (e2e smoke + a11y)    |
+| lefthook                  | latest (pre-commit + commit-msg)                 |
+| Knip + dependency-cruiser | latest (quality guards)                          |
+| Renovate                  | hosted (dependency updates)                      |
 
 ## Commands
 
-| Purpose | Command |
-|---|---|
-| Install deps | `pnpm install` |
-| Dev server | `pnpm dev` |
-| Production build | `pnpm build` |
-| Production serve (locally) | `pnpm start` |
-| Lint | `pnpm lint` |
-| Lint + auto-fix | `pnpm lint:fix` |
-| Format check | `pnpm format:check` |
-| Format write | `pnpm format` |
-| Typecheck | `pnpm typecheck` |
-| Unit tests | `pnpm test` |
-| Unit tests (watch) | `pnpm test:watch` |
-| E2E smoke + axe | `pnpm test:e2e` |
-| Unused code check | `pnpm knip` |
-| Architecture deps check | `pnpm depcruise` |
-| Full CI suite locally | `pnpm ci` |
+| Purpose                    | Command             |
+| -------------------------- | ------------------- |
+| Install deps               | `pnpm install`      |
+| Dev server                 | `pnpm dev`          |
+| Production build           | `pnpm build`        |
+| Production serve (locally) | `pnpm start`        |
+| Lint                       | `pnpm lint`         |
+| Lint + auto-fix            | `pnpm lint:fix`     |
+| Format check               | `pnpm format:check` |
+| Format write               | `pnpm format`       |
+| Typecheck                  | `pnpm typecheck`    |
+| Unit tests                 | `pnpm test`         |
+| Unit tests (watch)         | `pnpm test:watch`   |
+| E2E smoke + axe            | `pnpm test:e2e`     |
+| Unused code check          | `pnpm knip`         |
+| Architecture deps check    | `pnpm depcruise`    |
+| Full CI suite locally      | `pnpm ci`           |
 
 ## Conventions (one rule each, link → deep dive)
 
@@ -1633,19 +1686,19 @@ Personal portfolio site for Aleksander Bołtryk, freelance software engineer. De
 
 ## Do nots
 
-| ❌ Don't | Why |
-|---|---|
-| Use `git commit --no-verify` | Bypasses lefthook commit-msg / commit checks — the rules exist for a reason. |
-| Add `Co-Authored-By: Claude ...` to commits | Explicitly removed by user. |
-| Put inline strings in JSX (`<h1>Welcome</h1>`) | Use `t("home.welcome")` from `useTranslations()` / `getTranslations()`. Lint catches this. |
-| Add new keys to `en.json` only | Both `pl.json` and `en.json` must stay in lockstep. The `key-parity.test.ts` Vitest test will fail otherwise. |
-| Use default exports on components | Default exports drift on rename. Use named exports. Exceptions: Next.js route files (`page.tsx`, `layout.tsx`, etc.) — required by the framework. |
-| Create barrel `index.ts` re-exports | Kills tree-shaking and slows `tsserver`. Import from the canonical file. |
-| Add a production `dependency` without an ADR | New runtime deps must have a recorded reason in `docs/adr/`. |
-| Hand-edit `pnpm-lock.yaml` | Always change via `pnpm` commands. |
-| Create new CSS files | Tailwind utility classes only. `src/app/globals.css` is the single global. |
-| Add a new top-level path alias | `@/*` is the only alias. Multiple aliases add tax for no gain. |
-| Translate URL paths | Both PL and EN share the same URLs. PL `/projects/`, EN `/en/projects/` — never `/projekty/`. |
+| ❌ Don't                                       | Why                                                                                                                                               |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Use `git commit --no-verify`                   | Bypasses lefthook commit-msg / commit checks — the rules exist for a reason.                                                                      |
+| Add `Co-Authored-By: Claude ...` to commits    | Explicitly removed by user.                                                                                                                       |
+| Put inline strings in JSX (`<h1>Welcome</h1>`) | Use `t("home.welcome")` from `useTranslations()` / `getTranslations()`. Lint catches this.                                                        |
+| Add new keys to `en.json` only                 | Both `pl.json` and `en.json` must stay in lockstep. The `key-parity.test.ts` Vitest test will fail otherwise.                                     |
+| Use default exports on components              | Default exports drift on rename. Use named exports. Exceptions: Next.js route files (`page.tsx`, `layout.tsx`, etc.) — required by the framework. |
+| Create barrel `index.ts` re-exports            | Kills tree-shaking and slows `tsserver`. Import from the canonical file.                                                                          |
+| Add a production `dependency` without an ADR   | New runtime deps must have a recorded reason in `docs/adr/`.                                                                                      |
+| Hand-edit `pnpm-lock.yaml`                     | Always change via `pnpm` commands.                                                                                                                |
+| Create new CSS files                           | Tailwind utility classes only. `src/app/globals.css` is the single global.                                                                        |
+| Add a new top-level path alias                 | `@/*` is the only alias. Multiple aliases add tax for no gain.                                                                                    |
+| Translate URL paths                            | Both PL and EN share the same URLs. PL `/projects/`, EN `/en/projects/` — never `/projekty/`.                                                     |
 
 ## References
 
@@ -1670,6 +1723,7 @@ git commit -m "docs(agents): add canonical AGENTS.md contract"
 ### Task 23: CLAUDE.md shim
 
 **Files:**
+
 - Create: `CLAUDE.md`
 
 - [ ] **Step 1: Create `CLAUDE.md`**
@@ -1703,6 +1757,7 @@ git commit -m "docs(agents): add CLAUDE.md shim with Claude Code specifics"
 ### Task 24: docs/conventions/ — index, commits, naming
 
 **Files:**
+
 - Create: `docs/conventions/index.md`
 - Create: `docs/conventions/commits.md`
 - Create: `docs/conventions/naming.md`
@@ -1714,17 +1769,17 @@ git commit -m "docs(agents): add CLAUDE.md shim with Claude Code specifics"
 
 Deep-dive rulebooks for each area of the codebase. Start with `AGENTS.md` for the overview — descend here only when you need details.
 
-| Area | Doc |
-|---|---|
-| Commits & PR titles | [commits.md](commits.md) |
-| Naming (files, components, hooks, vars) | [naming.md](naming.md) |
-| File organization & path aliases | [file-organization.md](file-organization.md) |
-| Code style (TS, ESLint, Prettier) | [code-style.md](code-style.md) |
-| i18n (next-intl, dictionaries, keys) | [i18n.md](i18n.md) |
-| Testing (Vitest, Playwright, axe) | [testing.md](testing.md) |
-| Documentation (JSDoc, doc-in-sync, ADR triggers) | [documentation.md](documentation.md) |
-| Dependencies (ADR-required, Renovate) | [dependencies.md](dependencies.md) |
-| Workflow (branches, PRs, reviews) | [workflow.md](workflow.md) |
+| Area                                             | Doc                                          |
+| ------------------------------------------------ | -------------------------------------------- |
+| Commits & PR titles                              | [commits.md](commits.md)                     |
+| Naming (files, components, hooks, vars)          | [naming.md](naming.md)                       |
+| File organization & path aliases                 | [file-organization.md](file-organization.md) |
+| Code style (TS, ESLint, Prettier)                | [code-style.md](code-style.md)               |
+| i18n (next-intl, dictionaries, keys)             | [i18n.md](i18n.md)                           |
+| Testing (Vitest, Playwright, axe)                | [testing.md](testing.md)                     |
+| Documentation (JSDoc, doc-in-sync, ADR triggers) | [documentation.md](documentation.md)         |
+| Dependencies (ADR-required, Renovate)            | [dependencies.md](dependencies.md)           |
+| Workflow (branches, PRs, reviews)                | [workflow.md](workflow.md)                   |
 ```
 
 - [ ] **Step 2: Create `docs/conventions/commits.md`**
@@ -1733,9 +1788,11 @@ Deep-dive rulebooks for each area of the codebase. Start with `AGENTS.md` for th
 # Commits
 
 ## Why
+
 A consistent commit history is the canonical changelog. Conventional Commits also feed `commitlint`, Renovate's `semanticCommits`, and (future) `semantic-release`.
 
 ## Rules
+
 1. Format: `<type>(<scope>)?: <subject>` — type required, scope optional.
 2. Allowed types: `feat | fix | docs | style | refactor | perf | test | build | ci | chore | revert`.
 3. Subject: imperative mood, lowercase, no trailing period, max 100 chars on the header line.
@@ -1745,30 +1802,39 @@ A consistent commit history is the canonical changelog. Conventional Commits als
 7. All commit messages are in English.
 
 ## Examples
-
 ```
+
 feat(i18n): add PL/EN message dictionaries
 
 Adds `src/i18n/messages/pl.json` and `en.json` plus the
 `IntlMessages` type augmentation so `t()` autocompletes.
+
 ```
 
 ```
+
 fix(home): translate hardcoded "Welcome" to t("home.welcome")
+
 ```
 
 ```
+
 docs(adr): record decision to use next-intl over react-intl
 
 Refs: #12
+
 ```
 
 ```
+
 chore(deps): add zod for content schema validation
+
 ```
 
 ```
+
 ci: cache pnpm store in CI jobs
+
 ```
 
 ## Enforcement
@@ -1783,21 +1849,24 @@ ci: cache pnpm store in CI jobs
 
 - [ ] **Step 3: Create `docs/conventions/naming.md`**
 
-```md
+````md
 # Naming
 
 ## Why
+
 Predictable names mean predictable file locations and consistent agent output. Agents that drift on casing produce code review noise.
 
 ## Rules
 
 ### Files
+
 - Default: `kebab-case.ts` (e.g., `format-date.ts`, `user-service.ts`).
 - React components: `PascalCase.tsx` (e.g., `ProjectCard.tsx`).
 - Tests: same case as source + `.test.ts(x)` (e.g., `format-date.test.ts`, `ProjectCard.test.tsx`).
 - Hooks: `use-thing.ts`, function inside named `useThing`.
 
 ### Identifiers
+
 - React components: `PascalCase`, named export only (no defaults except where the framework requires).
 - Hooks: function starts with `use`, camelCase otherwise.
 - Functions / variables: `camelCase`.
@@ -1811,16 +1880,17 @@ Predictable names mean predictable file locations and consistent agent output. A
 
 ```ts
 // ✅ Files
-src/components/ui/Button.tsx
-src/lib/format-date.ts
-src/lib/use-debounced-value.ts
-src/lib/format-date.test.ts
+src / components / ui / Button.tsx;
+src / lib / format - date.ts;
+src / lib / use - debounced - value.ts;
+src / lib / format - date.test.ts;
 
 // ❌ Files
-src/components/ui/button.tsx          // component must be PascalCase
-src/lib/FormatDate.ts                 // util must be kebab-case
-src/lib/UseDebouncedValue.ts          // hook file must be use-thing.ts
+src / components / ui / button.tsx; // component must be PascalCase
+src / lib / FormatDate.ts; // util must be kebab-case
+src / lib / UseDebouncedValue.ts; // hook file must be use-thing.ts
 ```
+````
 
 ```ts
 // ✅ Identifiers
@@ -1837,27 +1907,31 @@ export default function ProjectCard() { ... }      // no default export on compo
 ```
 
 ## Enforcement
+
 - `eslint-plugin-unicorn/filename-case` — file casing (kebab + PascalCase override)
 - `eslint-plugin-import-x/no-default-export` — no default exports outside route files
 - `@typescript-eslint/naming-convention` (configured in flat config) — identifier casing
 
 ## See also
+
 - [code-style.md](code-style.md)
 - [file-organization.md](file-organization.md)
-```
+
+````
 
 - [ ] **Step 4: Commit**
 
 ```bash
 git add docs/conventions/index.md docs/conventions/commits.md docs/conventions/naming.md
 git commit -m "docs(conventions): add index, commits, and naming rules"
-```
+````
 
 ---
 
 ### Task 25: docs/conventions/ — file-organization, code-style
 
 **Files:**
+
 - Create: `docs/conventions/file-organization.md`
 - Create: `docs/conventions/code-style.md`
 
@@ -1867,26 +1941,28 @@ git commit -m "docs(conventions): add index, commits, and naming rules"
 # File organization
 
 ## Why
+
 A predictable layout makes the codebase navigable for agents working with limited context. Co-locating things that change together reduces edit-drift across distant files.
 
 ## Layout
+```
 
-```
 src/
-├── app/                      # Next.js routes ONLY (page.tsx, layout.tsx, route.ts, etc.)
-│   └── [locale]/             # locale segment, defines per-locale layout
+├── app/ # Next.js routes ONLY (page.tsx, layout.tsx, route.ts, etc.)
+│ └── [locale]/ # locale segment, defines per-locale layout
 ├── components/
-│   ├── ui/                   # primitives (Button, Card, Input)
-│   └── layout/               # site-wide layout pieces (Header, Footer)
-├── features/                 # feature-scoped modules (each owns its sub-tree)
-│   └── <feature>/            # components, hooks, types, helpers for that feature
-├── lib/                      # framework-agnostic utilities (no React, no Next imports)
-├── content/                  # typed content arrays (projects.ts, services.ts)
-├── i18n/                     # next-intl wiring + messages
-├── types/                    # cross-cutting types (i18n.d.ts, content.ts)
-├── styles/                   # Tailwind globals (if expanded beyond app/globals.css)
-└── middleware.ts             # next-intl middleware
-```
+│ ├── ui/ # primitives (Button, Card, Input)
+│ └── layout/ # site-wide layout pieces (Header, Footer)
+├── features/ # feature-scoped modules (each owns its sub-tree)
+│ └── <feature>/ # components, hooks, types, helpers for that feature
+├── lib/ # framework-agnostic utilities (no React, no Next imports)
+├── content/ # typed content arrays (projects.ts, services.ts)
+├── i18n/ # next-intl wiring + messages
+├── types/ # cross-cutting types (i18n.d.ts, content.ts)
+├── styles/ # Tailwind globals (if expanded beyond app/globals.css)
+└── middleware.ts # next-intl middleware
+
+````
 
 ## Rules
 1. Routes ONLY live in `src/app/`. No business logic, no fetching glue — those go to `src/features/` or `src/lib/`.
@@ -1917,17 +1993,20 @@ import { ProjectCard } from "@/features/projects/ProjectCard";   // cross-featur
 
 // Any file:
 import { Button } from "@/components/ui";                    // no barrel
-```
+````
 
 ## Enforcement
+
 - `dependency-cruiser` rules: `no-feature-imports-from-app`, `no-cross-feature-imports`, `ui-pure`, `no-orphans`, `no-circular`
 - `eslint-plugin-import-x/no-self-import`
 - Knip catches orphans (files never imported)
 
 ## See also
+
 - [`.dependency-cruiser.cjs`](../../.dependency-cruiser.cjs)
 - [naming.md](naming.md)
-```
+
+````
 
 - [ ] **Step 2: Create `docs/conventions/code-style.md`**
 
@@ -1991,9 +2070,10 @@ import { ReactNode } from 'react';        // missing `type`, wrong quote, no gro
 export default function card({ children }) {    // default export, no type, wrong casing
   return <div className="bg-white p-4 flex shadow rounded-lg items-center justify-center">{children}</div>;
 }
-```
+````
 
 ## Enforcement
+
 - `pnpm lint` runs ESLint
 - `pnpm format:check` runs Prettier
 - `pnpm typecheck` runs `tsc --noEmit`
@@ -2001,32 +2081,36 @@ export default function card({ children }) {    // default export, no type, wron
 - lefthook auto-fixes Prettier + ESLint on `pre-commit`
 
 ## See also
+
 - [`eslint.config.ts`](../../eslint.config.ts)
 - [`.prettierrc.json`](../../.prettierrc.json)
 - [`tsconfig.json`](../../tsconfig.json)
-```
+
+````
 
 - [ ] **Step 3: Commit**
 
 ```bash
 git add docs/conventions/file-organization.md docs/conventions/code-style.md
 git commit -m "docs(conventions): add file organization and code style rules"
-```
+````
 
 ---
 
 ### Task 26: docs/conventions/ — i18n, testing
 
 **Files:**
+
 - Create: `docs/conventions/i18n.md`
 - Create: `docs/conventions/testing.md`
 
 - [ ] **Step 1: Create `docs/conventions/i18n.md`**
 
-```md
+````md
 # i18n
 
 ## Why
+
 Every user-visible string lives in a dictionary so translating a copy change touches one location, not a dozen JSX files. Type-safe keys mean agents physically cannot ship a typo.
 
 ## Setup
@@ -2057,6 +2141,8 @@ Every user-visible string lives in a dictionary so translating a copy change tou
    const t = await getTranslations("about");
    return <button>{t("cta-button")}</button>;
    ```
+````
+
 4. In a Client Component:
    ```tsx
    "use client";
@@ -2070,6 +2156,7 @@ Every user-visible string lives in a dictionary so translating a copy change tou
 ## Static export caveat
 
 The site builds with `output: "export"`, so `middleware.ts` runs only in `pnpm dev`. Locale detection in production happens via URL only — there is no `Accept-Language` header inspection. Build produces:
+
 - `out/index.html` (PL home, default locale)
 - `out/en/index.html` (EN home)
 - `out/<route>/index.html` (PL each route)
@@ -2093,7 +2180,7 @@ export default async function AboutPage({ params }: Props) {
 
 // ❌
 export default function AboutPage() {
-  return <h1>About me</h1>;            // inline string, no translation
+  return <h1>About me</h1>; // inline string, no translation
 }
 ```
 
@@ -2110,15 +2197,18 @@ export default function AboutPage() {
 ```
 
 ## Enforcement
+
 - `i18next/no-literal-string` (ESLint) — warns on inline JSX text
 - `src/i18n/key-parity.test.ts` — fails CI on dictionary divergence
 - `IntlMessages` type augmentation — `t("nonexistent.key")` is a TS error
 
 ## See also
+
 - [`src/i18n/routing.ts`](../../src/i18n/routing.ts)
 - [`src/i18n/request.ts`](../../src/i18n/request.ts)
 - External: https://next-intl.dev/docs/getting-started/app-router
-```
+
+````
 
 - [ ] **Step 2: Create `docs/conventions/testing.md`**
 
@@ -2163,7 +2253,7 @@ describe("formatDate", () => {
     expect(() => formatDate(new Date("nope"))).toThrow();
   });
 });
-```
+````
 
 ```ts
 // e2e/smoke.spec.ts already exists; add new routes here.
@@ -2185,35 +2275,40 @@ test.describe("route /projects", () => {
 - All: `pnpm ci`
 
 ## Enforcement
+
 - CI runs `pnpm test` (unit) and `pnpm test:e2e` (after `pnpm build`). Both block merge.
 
 ## See also
+
 - [`vitest.config.ts`](../../vitest.config.ts)
 - [`playwright.config.ts`](../../playwright.config.ts)
-```
+
+````
 
 - [ ] **Step 3: Commit**
 
 ```bash
 git add docs/conventions/i18n.md docs/conventions/testing.md
 git commit -m "docs(conventions): add i18n and testing rules"
-```
+````
 
 ---
 
 ### Task 27: docs/conventions/ — documentation, dependencies, workflow
 
 **Files:**
+
 - Create: `docs/conventions/documentation.md`
 - Create: `docs/conventions/dependencies.md`
 - Create: `docs/conventions/workflow.md`
 
 - [ ] **Step 1: Create `docs/conventions/documentation.md`**
 
-```md
+````md
 # Documentation
 
 ## Why
+
 Documentation that drifts from code is worse than no documentation — agents take stale guidance as truth and propagate the rot. The discipline is: docs change in the same commit as the code they describe.
 
 ## Layers
@@ -2228,6 +2323,7 @@ Documentation that drifts from code is worse than no documentation — agents ta
 ## JSDoc rules
 
 Required tags on public exports of `src/lib/**`:
+
 - `@param` for each parameter
 - `@returns` (unless `void`)
 - `@example` when the function's name doesn't fully describe behavior
@@ -2249,6 +2345,7 @@ Components and hooks don't require JSDoc (their props/return types ARE the contr
  */
 export function formatDate(date: Date): string { ... }
 ```
+````
 
 ## Doc-in-sync rule
 
@@ -2258,27 +2355,30 @@ export function formatDate(date: Date): string { ... }
 
 ## When an ADR is required
 
-| Change | ADR required? |
-|---|---|
-| New `dependency` (production) | YES |
-| New `devDependency` (toolchain, e.g., a new linter) | YES |
-| New `devDependency` (minor utility) | NO |
-| Removed `dependency` | NO (one line in commit message) |
-| Existing dep major version bump | YES |
-| New framework or major lib (e.g., switching from next-intl to react-intl) | YES |
-| New convention (anything that becomes a rule) | YES |
-| Bug fix | NO |
-| Refactor with no behavior change | NO |
+| Change                                                                    | ADR required?                   |
+| ------------------------------------------------------------------------- | ------------------------------- |
+| New `dependency` (production)                                             | YES                             |
+| New `devDependency` (toolchain, e.g., a new linter)                       | YES                             |
+| New `devDependency` (minor utility)                                       | NO                              |
+| Removed `dependency`                                                      | NO (one line in commit message) |
+| Existing dep major version bump                                           | YES                             |
+| New framework or major lib (e.g., switching from next-intl to react-intl) | YES                             |
+| New convention (anything that becomes a rule)                             | YES                             |
+| Bug fix                                                                   | NO                              |
+| Refactor with no behavior change                                          | NO                              |
 
 ## Enforcement
+
 - `jsdoc/require-jsdoc` — warn on missing JSDoc for public exports of `src/lib/**`
 - PR template checklist (social enforcement for doc-in-sync)
 - Reviewer (you, self-review)
 
 ## See also
+
 - [`docs/adr/TEMPLATE.md`](../adr/TEMPLATE.md)
 - [dependencies.md](dependencies.md)
-```
+
+````
 
 - [ ] **Step 2: Create `docs/conventions/dependencies.md`**
 
@@ -2326,7 +2426,7 @@ Grouped updates: ESLint family, Next.js family, test tooling family.
 - [`.renovaterc.json`](../../.renovaterc.json)
 - [`knip.config.ts`](../../knip.config.ts)
 - [documentation.md](documentation.md)
-```
+````
 
 - [ ] **Step 3: Create `docs/conventions/workflow.md`**
 
@@ -2334,11 +2434,13 @@ Grouped updates: ESLint family, Next.js family, test tooling family.
 # Workflow
 
 ## Why
+
 Trunk-based development with a required PR keeps `main` always-deployable and forces every change through CI. Solo developers benefit from the same discipline — Future You is the reviewer.
 
 ## Branch naming
 
 `<type>/<slug>` where type is one of:
+
 - `feat/` — new feature
 - `fix/` — bug fix
 - `docs/` — docs only
@@ -2380,6 +2482,7 @@ If the PR changes a convention, the PR MUST include the updated `docs/convention
 PR template checklist surfaces both.
 
 ## See also
+
 - [commits.md](commits.md)
 - [documentation.md](documentation.md)
 - [`.github/pull_request_template.md`](../../.github/pull_request_template.md)
@@ -2397,6 +2500,7 @@ git commit -m "docs(conventions): add documentation, dependencies, and workflow 
 ### Task 28: docs/adr/ — TEMPLATE + 0001 meta-ADR
 
 **Files:**
+
 - Create: `docs/adr/TEMPLATE.md`
 - Create: `docs/adr/0001-record-architecture-decisions.md`
 
@@ -2526,6 +2630,7 @@ git commit -m "docs(adr): add MADR template and 0001 meta-ADR"
 ### Task 29: docs/adr/ — 0002 through 0007
 
 **Files:**
+
 - Create: `docs/adr/0002-use-agents-md-as-canonical-contract.md`
 - Create: `docs/adr/0003-pin-node-22-and-pnpm-9.md`
 - Create: `docs/adr/0004-eslint-flat-config-over-biome.md`
@@ -2798,6 +2903,7 @@ git commit -m "docs(adr): record 0002-0007 — agent contract, runtime pinning, 
 ### Task 30: docs/adr/ — 0008 through 0014
 
 **Files:**
+
 - Create: `docs/adr/0008-no-barrel-exports.md`
 - Create: `docs/adr/0009-trunk-based-required-pr-squash-merge.md`
 - Create: `docs/adr/0010-renovate-over-dependabot.md`
@@ -2947,6 +3053,7 @@ Feature folders and the `app/` / `features/` / `components/ui/` / `lib/` layerin
 ## Decision outcome
 
 Chosen: **dependency-cruiser** with rules:
+
 - No circular imports
 - `features/` cannot import from `app/`
 - Features cannot import each other
@@ -3055,12 +3162,14 @@ Open the PR — fill the template. Verify CI on the PR runs and is green.
 - [ ] **Step 4: One-time GitHub UI setup (flag to user)**
 
 After the PR merges, the user must do these GitHub UI steps:
+
 - **Settings → Branches → Branch protection rules**: add rule for `main`, require checks `lint`, `typecheck`, `test`, `build-and-e2e`, `commitlint`, require linear history, disable force pushes and deletions.
 - **Settings → Integrations → Renovate**: install the Renovate app on the repo (link in `.renovaterc.json` docs).
 
 - [ ] **Step 5: Verify production deploy**
 
 After merge to `main`, the existing `deploy.yml` runs. Within ~3 minutes:
+
 - Visit https://boltryk.com → loads "W trakcie budowy." (PL default)
 - Visit https://boltryk.com/en/ → loads "Under construction." (EN)
 
@@ -3095,6 +3204,7 @@ Before declaring done, verify each spec section is covered:
 14. **Site at boltryk.com stays green** → Task 31 verifies ✓
 
 Success criteria from the spec:
+
 - All 14 success criteria listed in spec § "Success criteria" → covered by Tasks 22, 23, 24-27, 28-30, 5 (`pnpm ci`), 19 (CI), 6 (lefthook), 20 (Renovate), 17 (key parity test), 16 (smoke + axe), 4 (ESLint catches), 2 (tsc catches), 7 (commitlint blocks), 31 (boltryk.com still loads).
 
 If any spec requirement is not covered above — stop and add a task before proceeding.
