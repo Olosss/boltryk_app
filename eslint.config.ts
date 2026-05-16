@@ -28,11 +28,19 @@ export default defineConfig([
     files: [
       "src/app/**/{page,layout,loading,error,not-found,template,default,route}.{ts,tsx}",
       "src/middleware.ts",
+      "src/i18n/request.ts",
       "next.config.ts",
       "postcss.config.mjs",
       "eslint.config.ts",
     ],
     rules: { "import-x/no-default-export": "off" },
+  },
+  {
+    files: ["**/*.d.ts"],
+    rules: {
+      "import-x/no-default-export": "off",
+      "@typescript-eslint/no-empty-object-type": "off",
+    },
   },
   globalIgnores([
     ".next/**",
