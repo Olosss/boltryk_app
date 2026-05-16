@@ -4,6 +4,7 @@ import { AboutSection } from "@/features/home/AboutSection";
 import { AreasSection } from "@/features/home/AreasSection";
 import { ExperienceSection } from "@/features/home/ExperienceSection";
 import { HeroSection } from "@/features/home/HeroSection";
+import { ProcessSection } from "@/features/home/ProcessSection";
 import { StackSection } from "@/features/home/StackSection";
 
 type Props = {
@@ -20,6 +21,7 @@ export default async function HomePage({ params }: Props) {
       <StackSection />
       <ExperienceSection />
       <AreasSection />
+      <ProcessSection />
     </main>
   );
 }

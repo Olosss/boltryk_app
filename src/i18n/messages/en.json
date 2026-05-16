@@ -132,5 +132,28 @@
         "description": "My side project. Mobile app for tracking food costs. Clean stack: Flutter + Riverpod, local database, custom design. Everything from scratch, solo."
       }
     }
+  },
+  "process": {
+    "section-label": "Process",
+    "title": "Four principles I build every project on.",
+    "sub": "Day job, side project, freelance — no difference.",
+    "steps": {
+      "requirements": {
+        "title": "Requirements before code.",
+        "description": "Before I write anything, I ask the client about the goal, business context, and constraints. No clear brief means it's too early for code."
+      },
+      "architecture": {
+        "title": "Architecture from the first commit.",
+        "description": "Small, swappable components. Explicit dependencies. A repo readable a year later without hand-holding."
+      },
+      "delivery": {
+        "title": "Full cycle, finished to the end.",
+        "description": "A feature isn't done until it's in production and tested."
+      },
+      "quality": {
+        "title": "Quality over speed.",
+        "description": "Slowly, once, done right. Beats fast, twice, done wrong."
+      }
+    }
   }
 }

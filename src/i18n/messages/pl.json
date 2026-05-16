@@ -132,5 +132,28 @@
         "description": "Mój side project. Aplikacja mobilna do trackowania kosztów jedzenia. Czysty stack: Flutter + Riverpod, lokalna baza, własny design. Wszystko od zera, w pojedynkę."
       }
     }
+  },
+  "process": {
+    "section-label": "Jak pracuję",
+    "title": "Cztery zasady, na których buduję każdy projekt.",
+    "sub": "Etat, side project, freelance — bez różnicy.",
+    "steps": {
+      "requirements": {
+        "title": "Wymagania przed kodem.",
+        "description": "Zanim cokolwiek napiszę, pytam klienta o cel, kontekst biznesowy i ograniczenia. Brak jasnego briefu to znak, że jest za wcześnie na kod."
+      },
+      "architecture": {
+        "title": "Architektura od pierwszego commita.",
+        "description": "Małe, wymienne komponenty. Eksplicytne zależności. Repo, które po roku da się czytać bez prowadzenia kogoś za rękę."
+      },
+      "delivery": {
+        "title": "Pełen cykl, kończony do końca.",
+        "description": "Feature nie jest skończony, dopóki nie jest na produkcji i przetestowany."
+      },
+      "quality": {
+        "title": "Jakość przed prędkością.",
+        "description": "Wolniej, raz, dobrze. Niż szybko, dwa razy, źle."
+      }
+    }
   }
 }
