@@ -27,16 +27,16 @@ Predictable names mean predictable file locations and consistent agent output. C
 
 ## Examples
 
-```ts
-// ✅ Files
-src / components / ui / Button.tsx;
-src / lib / format - date.ts;
-src / lib / use - debounced - value.ts;
+```text
+✅ Files
+src/components/ui/Button.tsx
+src/lib/format-date.ts
+src/lib/use-debounced-value.ts
 
-// ❌ Files
-src / components / ui / button.tsx; // component must be PascalCase
-src / lib / FormatDate.ts; // util must be kebab-case
-src / lib / UseDebouncedValue.ts; // hook file must be kebab-case
+❌ Files
+src/components/ui/button.tsx          # component must be PascalCase
+src/lib/FormatDate.ts                 # util must be kebab-case
+src/lib/UseDebouncedValue.ts          # hook file must be kebab-case
 ```
 
 ```ts

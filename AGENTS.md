@@ -10,32 +10,32 @@ Personal portfolio site for Aleksander Bołtryk. Deployed as a static export to 
 
 ## Stack
 
-| | Version |
-|---|---|
-| Node | 22 LTS (`.nvmrc` + `engines.node`) |
-| pnpm | 9.15.x (`packageManager` + Corepack) |
-| Next.js | 16 (App Router, `output: "export"`) |
-| React | 19 |
-| TypeScript | 5.9, `strict` + `noUncheckedIndexedAccess` |
-| Tailwind | 4 |
-| next-intl | 4 (PL default + EN, `localePrefix: "as-needed"`) |
-| ESLint | 9 flat config + `typescript-eslint recommended` + `import-x` |
-| Prettier | 3 + `prettier-plugin-tailwindcss` |
+|            | Version                                                      |
+| ---------- | ------------------------------------------------------------ |
+| Node       | 22 LTS (`.nvmrc` + `engines.node`)                           |
+| pnpm       | 9.15.x (`packageManager` + Corepack)                         |
+| Next.js    | 16 (App Router, `output: "export"`)                          |
+| React      | 19                                                           |
+| TypeScript | 5.9, `strict` + `noUncheckedIndexedAccess`                   |
+| Tailwind   | 4                                                            |
+| next-intl  | 4 (PL default + EN, `localePrefix: "as-needed"`)             |
+| ESLint     | 9 flat config + `typescript-eslint recommended` + `import-x` |
+| Prettier   | 3 + `prettier-plugin-tailwindcss`                            |
 
 ## Commands
 
-| Purpose | Command |
-|---|---|
-| Install deps | `pnpm install` |
-| Dev server | `pnpm dev` |
-| Production build | `pnpm build` |
-| Production serve | `pnpm start` |
-| Lint | `pnpm lint` |
-| Lint + auto-fix | `pnpm lint:fix` |
-| Format check | `pnpm format:check` |
-| Format write | `pnpm format` |
-| Typecheck | `pnpm typecheck` |
-| Full CI suite locally | `pnpm ci` |
+| Purpose               | Command             |
+| --------------------- | ------------------- |
+| Install deps          | `pnpm install`      |
+| Dev server            | `pnpm dev`          |
+| Production build      | `pnpm build`        |
+| Production serve      | `pnpm start`        |
+| Lint                  | `pnpm lint`         |
+| Lint + auto-fix       | `pnpm lint:fix`     |
+| Format check          | `pnpm format:check` |
+| Format write          | `pnpm format`       |
+| Typecheck             | `pnpm typecheck`    |
+| Full CI suite locally | `pnpm ci`           |
 
 ## Conventions
 
@@ -49,19 +49,19 @@ Each rule has its own deep-dive doc in `docs/conventions/`. Skim the list, jump 
 
 ## Do nots
 
-| ❌ Don't | Why |
-|---|---|
-| Add `Co-Authored-By: Claude ...` to commits | Explicitly removed by user. Plain commit body only. |
-| Put inline strings in JSX (`<h1>Welcome</h1>`) | Use `t("home.welcome")` from `useTranslations()` / `getTranslations()`. |
-| Add new keys to `en.json` only | Both `pl.json` and `en.json` must stay in lockstep — same shape, same keys. |
-| Use default exports on components | Default exports drift on rename. Use named exports. Exceptions: Next.js route files (`page.tsx`, `layout.tsx`, etc.) — framework requires defaults. |
-| Create barrel `index.ts` re-exports | Kills tree-shaking and slows `tsserver`. Import from the canonical file. |
-| Hand-edit `pnpm-lock.yaml` | Always change via `pnpm` commands. |
-| Translate URL paths | Both PL and EN share the same URLs. PL `/projects/`, EN `/en/projects/` — never `/projekty/`. |
-| Add a new top-level path alias | `@/*` is the only alias. Multiple aliases add tax for no gain. |
-| Use `git commit --no-verify` | We don't run mandatory hooks today, but the principle holds — never bypass quality gates. |
-| Create new CSS files | Tailwind utility classes only. `src/app/globals.css` is the single global. |
-| Edit `tsconfig.json` whitespace/formatting | Next build owns this file — it's in `.prettierignore`. Only touch `compilerOptions` values. |
+| ❌ Don't                                       | Why                                                                                                                                                 |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Add `Co-Authored-By: Claude ...` to commits    | Explicitly removed by user. Plain commit body only.                                                                                                 |
+| Put inline strings in JSX (`<h1>Welcome</h1>`) | Use `t("home.welcome")` from `useTranslations()` / `getTranslations()`.                                                                             |
+| Add new keys to `en.json` only                 | Both `pl.json` and `en.json` must stay in lockstep — same shape, same keys.                                                                         |
+| Use default exports on components              | Default exports drift on rename. Use named exports. Exceptions: Next.js route files (`page.tsx`, `layout.tsx`, etc.) — framework requires defaults. |
+| Create barrel `index.ts` re-exports            | Kills tree-shaking and slows `tsserver`. Import from the canonical file.                                                                            |
+| Hand-edit `pnpm-lock.yaml`                     | Always change via `pnpm` commands.                                                                                                                  |
+| Translate URL paths                            | Both PL and EN share the same URLs. PL `/projects/`, EN `/en/projects/` — never `/projekty/`.                                                       |
+| Add a new top-level path alias                 | `@/*` is the only alias. Multiple aliases add tax for no gain.                                                                                      |
+| Use `git commit --no-verify`                   | We don't run mandatory hooks today, but the principle holds — never bypass quality gates.                                                           |
+| Create new CSS files                           | Tailwind utility classes only. `src/app/globals.css` is the single global.                                                                          |
+| Edit `tsconfig.json` whitespace/formatting     | Next build owns this file — it's in `.prettierignore`. Only touch `compilerOptions` values.                                                         |
 
 ## Workflow
 
