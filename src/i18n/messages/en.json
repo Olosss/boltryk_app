@@ -53,5 +53,10 @@
       "zone-k": "tz",
       "zone-v": "UTC+1 / CET"
     }
+  },
+  "stack": {
+    "section-label": "Stack",
+    "title": "Tools I know inside out.",
+    "sub": "Not from tutorials. From production."
   }
 }

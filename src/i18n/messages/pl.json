@@ -53,5 +53,10 @@
       "zone-k": "strefa",
       "zone-v": "UTC+1 / CET"
     }
+  },
+  "stack": {
+    "section-label": "Stack",
+    "title": "Narzędzia, które znam na wylot.",
+    "sub": "Nie z tutoriala. Z produkcji."
   }
 }
