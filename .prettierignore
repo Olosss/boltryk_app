@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+build
+pnpm-lock.yaml
+public
+coverage
+playwright-report
+test-results
+.idea
+tsconfig.json
