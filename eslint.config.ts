@@ -82,6 +82,13 @@ export default defineConfig([
       "jsdoc/require-jsdoc": "off",
     },
   },
+  {
+    // Ambient declaration files use `export default` to type CJS packages — that is correct TS idiom.
+    files: ["src/types/**/*.d.ts"],
+    rules: {
+      "import-x/no-default-export": "off",
+    },
+  },
   globalIgnores([
     ".next/**",
     "out/**",
