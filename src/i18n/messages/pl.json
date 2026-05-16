@@ -1,9 +1,57 @@
 {
   "meta": {
-    "site-title": "Aleksander Bołtryk",
-    "site-description": "Strona osobista. W trakcie budowy."
+    "site-title": "Aleksander Bołtryk — Senior Software Engineer",
+    "site-description": "Pełen stack: mobile, web, backend. Portfolio inżyniera oprogramowania."
   },
-  "home": {
-    "under-construction": "W trakcie budowy."
+  "nav": {
+    "brand-name": "Aleksander Bołtryk",
+    "about": "O mnie",
+    "stack": "Stack",
+    "experience": "Doświadczenie",
+    "areas": "Obszary",
+    "process": "Proces",
+    "contact": "Kontakt",
+    "theme-toggle": "Przełącz motyw",
+    "lang-switch": "Język"
+  },
+  "hero": {
+    "status": "Otwarty na rozmowy",
+    "headline-main": "Inżynieria, która zostaje",
+    "headline-accent": "na lata.",
+    "lede": "Full-stack developer z mobile w korzeniach: natywne aplikacje, Flutter, web, backend — nie wybieram platformy, dobieram ją do problemu. Pisałem już wszystko: od e-commerce, przez dashboardy produkcyjne, po systemy gadające z urządzeniami przez BLE na własnym protokole. Lubię nowoczesne narzędzia i design, który nie krzyczy.",
+    "cta-primary": "Napisz do mnie",
+    "cta-secondary": "Zobacz realizacje",
+    "meta": {
+      "location-k": "Lokalizacja",
+      "location-v": "Białystok, PL · Remote-friendly",
+      "experience-k": "Doświadczenie",
+      "experience-v": "7 lat komercyjnie",
+      "specialization-k": "Specjalizacja",
+      "specialization-v": "Full-stack: mobile, web, backend",
+      "status-k": "Status",
+      "status-v": "Open to opportunities"
+    }
+  },
+  "about": {
+    "section-label": "O mnie",
+    "title": "Pełen stack, jedna głowa.",
+    "sub": "Od designu, przez kod, po wdrożenie — pełen cykl w jednych rękach.",
+    "p1": "Zaczynałem od natywnych aplikacji — <b>Swift</b> na iOS i <b>Kotlin</b> na Androidzie. Później Flutter, web, backend. Po drodze obroniłem magistra z IT i pracowałem nad produktami obsługującymi ponad 100 tys. dziennych użytkowników, dla klientów z Australii, Wielkiej Brytanii i USA.",
+    "p2": "Robiłem aplikacje mobilne, sklepy online, gry mobilne, a nawet aplikację do konfiguracji urządzeń przez <b>BLE</b> z własnym protokołem. Jestem fanem <b>czystej architektury</b> i porządku w kodzie — małe, wymienne komponenty, eksplicytne zależności, repo które po roku da się przeczytać bez prowadzenia kogoś za rękę.",
+    "p3": "Ostatnio mocno wciągnęły mnie <b>narzędzia AI</b> i to, jak zmieniają codzienną pracę programisty. Lubię eksperymentować z agentami i nowymi podejściami — wtedy, kiedy widać realny zysk, nie tylko hype.",
+    "card": {
+      "name-k": "imię",
+      "name-v": "Aleksander Bołtryk",
+      "role-k": "rola",
+      "role-v": "Senior Software Engineer",
+      "stack-k": "stack",
+      "stack-v": "TS / Next / Node",
+      "email-k": "email",
+      "email-v": "aleksander.boltryk@gmail.com",
+      "github-k": "github",
+      "github-v": "@Olosss",
+      "zone-k": "strefa",
+      "zone-v": "UTC+1 / CET"
+    }
   }
 }

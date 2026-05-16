@@ -1,9 +1,57 @@
 {
   "meta": {
-    "site-title": "Aleksander Bołtryk",
-    "site-description": "Personal portfolio. Currently under construction."
+    "site-title": "Aleksander Bołtryk — Senior Software Engineer",
+    "site-description": "Full stack: mobile, web, backend. Software engineer portfolio."
   },
-  "home": {
-    "under-construction": "Under construction."
+  "nav": {
+    "brand-name": "Aleksander Bołtryk",
+    "about": "About",
+    "stack": "Stack",
+    "experience": "Experience",
+    "areas": "Areas",
+    "process": "Process",
+    "contact": "Contact",
+    "theme-toggle": "Toggle theme",
+    "lang-switch": "Language"
+  },
+  "hero": {
+    "status": "Open to chat",
+    "headline-main": "Engineering that stays",
+    "headline-accent": "for years.",
+    "lede": "Full-stack developer with mobile in my roots: native apps, Flutter, web, backend — I don't pick a platform, I pick the right one for the problem. I've built everything: from e-commerce, through production dashboards, to systems talking to devices over BLE on a custom protocol. I like modern tooling and design that doesn't shout.",
+    "cta-primary": "Get in touch",
+    "cta-secondary": "See work",
+    "meta": {
+      "location-k": "Location",
+      "location-v": "Białystok, PL · Remote-friendly",
+      "experience-k": "Experience",
+      "experience-v": "7 years commercial",
+      "specialization-k": "Specialization",
+      "specialization-v": "Full-stack: mobile, web, backend",
+      "status-k": "Status",
+      "status-v": "Open to opportunities"
+    }
+  },
+  "about": {
+    "section-label": "About",
+    "title": "Full stack, one mind.",
+    "sub": "From design, through code, to deployment — the full cycle in one pair of hands.",
+    "p1": "Started with native apps — <b>Swift</b> on iOS and <b>Kotlin</b> on Android. Later came Flutter, web, backend. Along the way I earned a master's in IT and worked on products serving over 100k daily users, for clients from Australia, the UK, and the US.",
+    "p2": "I've built mobile apps, online stores, mobile games, and even an app for configuring devices over <b>BLE</b> with a custom protocol. I'm a fan of <b>clean architecture</b> and order in code — small, swappable components, explicit dependencies, a repo readable after a year without hand-holding.",
+    "p3": "Lately I've been deep into <b>AI tooling</b> and how it's changing day-to-day development. I like experimenting with agents and new approaches — when there's real upside, not just hype.",
+    "card": {
+      "name-k": "name",
+      "name-v": "Aleksander Bołtryk",
+      "role-k": "role",
+      "role-v": "Senior Software Engineer",
+      "stack-k": "stack",
+      "stack-v": "TS / Next / Node",
+      "email-k": "email",
+      "email-v": "aleksander.boltryk@gmail.com",
+      "github-k": "github",
+      "github-v": "@Olosss",
+      "zone-k": "tz",
+      "zone-v": "UTC+1 / CET"
+    }
   }
 }
