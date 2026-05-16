@@ -1,9 +1,5 @@
 # boltryk.com
 
-Personal portfolio site for Aleksander Bołtryk — software engineer.
-
-**Live:** https://boltryk.com
-
 ## Stack
 
 - **Next.js 16** (App Router, static export)
