@@ -32,7 +32,7 @@ export const TopNav = () => {
     >
       <Container>
         <div className="flex h-16 items-center justify-between">
-          <Brand label={t("brand-name")} />
+          <Brand label={t("brand-name")} hideLabel />
           <div className="flex items-center gap-7">
             {SECTIONS.map((s) => (
               <NavAnchor key={s.href} href={s.href} label={t(s.labelKey)} />

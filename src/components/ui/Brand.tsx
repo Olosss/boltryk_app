@@ -3,9 +3,10 @@ import clsx from "clsx";
 type BrandProps = {
   label: string;
   direction?: "row" | "column";
+  hideLabel?: boolean;
 };
 
-export const Brand = ({ label, direction = "row" }: BrandProps) => (
+export const Brand = ({ label, direction = "row", hideLabel = false }: BrandProps) => (
   <a
     href="#hero"
     aria-label={label}
@@ -19,7 +20,7 @@ export const Brand = ({ label, direction = "row" }: BrandProps) => (
       <span className="bg-border block h-3.5 w-px" />
       <span className="text-fg font-mono text-sm font-bold tracking-tight">AB</span>
     </span>
-    <span>{label}</span>
+    {!hideLabel && <span>{label}</span>}
   </a>
 );
 
