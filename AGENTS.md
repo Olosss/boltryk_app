@@ -86,8 +86,6 @@ Each rule has its own deep-dive doc in `docs/conventions/`. Skim the list, jump 
 
 ## References
 
-- Spec: [`docs/superpowers/specs/2026-05-15-ai-first-conventions-design.md`](docs/superpowers/specs/2026-05-15-ai-first-conventions-design.md)
-- Implementation plan: [`docs/superpowers/plans/2026-05-15-ai-first-conventions-plan.md`](docs/superpowers/plans/2026-05-15-ai-first-conventions-plan.md)
 - Convention index: [`docs/conventions/index.md`](docs/conventions/index.md)
 - Next.js App Router: https://nextjs.org/docs/app
 - next-intl: https://next-intl.dev/
