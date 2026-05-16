@@ -83,5 +83,54 @@
         "description": "Swift on iOS, Kotlin on Android — often the same feature on both sides. Device configuration apps. This is where I caught my love of clean architecture."
       }
     }
+  },
+  "areas": {
+    "section-label": "Areas",
+    "title": "Areas where I work.",
+    "sub": "Most projects are under NDA — below are the product and tech categories where I have real experience.",
+    "items": {
+      "ble": {
+        "metric": "Custom BLE protocols",
+        "category": "IoT · 2023",
+        "stage": "Cross-platform",
+        "title": "Device configuration over BLE",
+        "description": "Multi-platform frontend (mobile + web) talking to devices over BLE with custom protocols. Working with the embedded team, defining protocols, firmware configuration."
+      },
+      "health-games": {
+        "metric": "100k+ DAU",
+        "category": "Health · 2020",
+        "stage": "Team project",
+        "title": "Gamified mobile apps",
+        "description": "Apps gamifying physical activity — step tracking, map integration, players from around the world. A product with a base of 100k+ daily users."
+      },
+      "ecommerce": {
+        "metric": "Multi-platform",
+        "category": "E-commerce · 2022",
+        "stage": "Multi-platform",
+        "title": "Cross-platform e-commerce",
+        "description": "Full multi-channel commerce platforms: mobile apps, CRM panel, web. Shopify integrations, B2B sector."
+      },
+      "heavy-data": {
+        "metric": "Heavy data platforms",
+        "category": "LegalTech / GovTech · 2025–2026",
+        "stage": "Active builds",
+        "title": "Data-heavy web platforms",
+        "description": "Web apps in legal and administrative sectors. Full stack: Next.js + Node.js + Drizzle. Heavily supported by AI in the daily workflow."
+      },
+      "edhealth": {
+        "metric": "Production-deployed",
+        "category": "EdTech / HealthTech · 2024",
+        "stage": "Production",
+        "title": "EdTech and HealthTech apps",
+        "description": "Mobile apps in education (language learning, content-driven UX) and mental health (appointment booking, chat, educational materials)."
+      },
+      "foodie": {
+        "metric": "Solo build",
+        "category": "Side project · 2024",
+        "stage": "Solo, ongoing",
+        "title": "Foodie — food expense tracker",
+        "description": "My side project. Mobile app for tracking food costs. Clean stack: Flutter + Riverpod, local database, custom design. Everything from scratch, solo."
+      }
+    }
   }
 }
