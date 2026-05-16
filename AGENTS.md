@@ -45,6 +45,8 @@ Each rule has its own deep-dive doc in `docs/conventions/`. Skim the list, jump 
 - **Naming**: kebab-case filenames, PascalCase component files only, named exports on components, hooks `use-thing.ts` / `useThing`. See [docs/conventions/naming.md](docs/conventions/naming.md).
 - **File organization**: feature folders under `src/features/`, UI primitives in `src/components/ui/`, framework-agnostic utils in `src/lib/`, no barrel `index.ts` exports. See [docs/conventions/file-organization.md](docs/conventions/file-organization.md).
 - **Code style**: TS strict, no default exports on components, ESLint flat config is law. See [docs/conventions/code-style.md](docs/conventions/code-style.md).
+- **Architecture & decomposition**: when to extract components/functions, Server vs Client Components, React 19 patterns, TS discipline (`satisfies` > `as`, branded types, `Result<T,E>`), Tailwind v4 patterns, a11y, performance defaults, security. See [docs/conventions/architecture.md](docs/conventions/architecture.md).
+- **Agent workflow**: read-first, state-intent, one-concern-per-turn, ambiguity → ask, i18n discipline, verify before commit, blast radius, summary discipline. See [docs/conventions/agent-workflow.md](docs/conventions/agent-workflow.md).
 - **i18n**: every user-visible string lives in `src/i18n/messages/{pl,en}.json`. No inline JSX strings. Keys English, kebab-case segments. See [docs/conventions/i18n.md](docs/conventions/i18n.md).
 
 ## Do nots
