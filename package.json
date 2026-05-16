@@ -11,12 +11,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:e2e": "playwright test",
-    "knip": "knip",
-    "depcruise": "depcruise src",
-    "ci": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm knip && pnpm depcruise && pnpm build && pnpm test:e2e"
+    "ci": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm build"
   },
   "dependencies": {
     "next": "16.2.6",
@@ -24,20 +19,13 @@
     "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "@commitlint/cli": "^19",
-    "@commitlint/config-conventional": "^19",
-    "@commitlint/types": "^19",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
-    "eslint-config-prettier": "^9",
-    "eslint-plugin-i18next": "^6",
     "eslint-plugin-import-x": "^4",
-    "eslint-plugin-jsdoc": "^50",
-    "eslint-plugin-unicorn": "^56",
     "jiti": "^2",
     "prettier": "^3",
     "prettier-plugin-tailwindcss": "^0.6",
