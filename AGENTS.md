@@ -19,6 +19,8 @@ Personal portfolio site for Aleksander Bołtryk. Deployed as a static export to 
 | TypeScript | 5.9, `strict` + `noUncheckedIndexedAccess`                   |
 | Tailwind   | 4                                                            |
 | next-intl  | 4 (PL default + EN, `localePrefix: "as-needed"`)             |
+| geist      | 1.7.x (Geist Sans + Mono via Next font loader)               |
+| clsx       | 2.1.x (conditional classNames; preferred over `classnames`)  |
 | ESLint     | 9 flat config + `typescript-eslint recommended` + `import-x` |
 | Prettier   | 3 + `prettier-plugin-tailwindcss`                            |
 
