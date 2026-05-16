@@ -58,5 +58,30 @@
     "section-label": "Stack",
     "title": "Narzędzia, które znam na wylot.",
     "sub": "Nie z tutoriala. Z produkcji."
+  },
+  "experience": {
+    "section-label": "Doświadczenie",
+    "title": "Od native do pełnego stacka.",
+    "sub": "Od natywnego mobile, przez Flutter, do pełnego stacka — w tej kolejności.",
+    "roles": {
+      "senior": {
+        "role": "Senior Full-stack Engineer",
+        "at": "web, mobile, backend",
+        "date": "2024 — obecnie",
+        "description": "Pełen stack: frontend w Next.js i React, backend w Node, mobile kontynuowane we Flutterze. Architektura, code review i dowożenie features end-to-end."
+      },
+      "cross-platform": {
+        "role": "Cross-platform Mobile Engineer",
+        "at": "Flutter, klienci AU / UK / US",
+        "date": "2021 — 2024",
+        "description": "Trzy lata głęboko we Flutterze. Aplikacje produkcyjne, integracje z urządzeniami przez BLE na własnym protokole, sklepy mobilne. Produkty obsługujące ponad 100 tys. dziennych użytkowników."
+      },
+      "native": {
+        "role": "Native Mobile Developer",
+        "at": "iOS + Android, równolegle",
+        "date": "2019 — 2021",
+        "description": "Swift na iOS, Kotlin na Androidzie — często ten sam feature po obu stronach. Aplikacje do konfiguracji urządzeń. Stąd wyniosłem zamiłowanie do czystej architektury."
+      }
+    }
   }
 }
