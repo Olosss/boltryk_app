@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { LangSwitch } from "@/components/layout/LangSwitch";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { useScrolled } from "@/components/layout/use-scrolled";
+import { Brand } from "@/components/ui/Brand";
 import { Container } from "@/components/ui/Container";
 
 const SECTIONS = [
@@ -31,15 +32,7 @@ export const TopNav = () => {
     >
       <Container>
         <div className="flex h-16 items-center justify-between">
-          <a
-            href="#hero"
-            className="text-fg inline-flex items-center gap-2.5 font-semibold tracking-[-0.02em]"
-          >
-            <span className="bg-fg text-bg grid h-[22px] w-[22px] place-items-center rounded-[5px] font-mono text-[12px] font-bold">
-              AB
-            </span>
-            <span>{t("brand-name")}</span>
-          </a>
+          <Brand label={t("brand-name")} />
           <div className="flex items-center gap-7">
             {SECTIONS.map((s) => (
               <NavAnchor key={s.href} href={s.href} label={t(s.labelKey)} />

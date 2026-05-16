@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
+import { Footer } from "@/components/layout/Footer";
 import { TopNav } from "@/components/layout/TopNav";
 import { routing } from "@/i18n/routing";
 
@@ -48,6 +49,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <NextIntlClientProvider messages={messages}>
           <TopNav />
           {children}
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>

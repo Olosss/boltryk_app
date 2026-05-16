@@ -155,5 +155,16 @@
         "description": "Slowly, once, done right. Beats fast, twice, done wrong."
       }
     }
+  },
+  "cta": {
+    "text": "Send a short note about what you'd like to talk about. A project, a technical problem, or just a chat about what I'm building right now.",
+    "button": "Get in touch"
+  },
+  "footer": {
+    "tagline": "Software engineer in TypeScript. Based in Białystok. I build things people use on Monday mornings.",
+    "page-heading": "Page",
+    "contact-heading": "Contact",
+    "copyright": "© 2026 Aleksander Bołtryk",
+    "metadata": "boltryk.com / v.2026.05"
   }
 }

@@ -2,6 +2,7 @@ import { setRequestLocale } from "next-intl/server";
 
 import { AboutSection } from "@/features/home/AboutSection";
 import { AreasSection } from "@/features/home/AreasSection";
+import { CtaSection } from "@/features/home/CtaSection";
 import { ExperienceSection } from "@/features/home/ExperienceSection";
 import { HeroSection } from "@/features/home/HeroSection";
 import { ProcessSection } from "@/features/home/ProcessSection";
@@ -22,6 +23,7 @@ export default async function HomePage({ params }: Props) {
       <ExperienceSection />
       <AreasSection />
       <ProcessSection />
+      <CtaSection />
     </main>
   );
 }

@@ -155,5 +155,16 @@
         "description": "Wolniej, raz, dobrze. Niż szybko, dwa razy, źle."
       }
     }
+  },
+  "cta": {
+    "text": "Napisz krótko, o czym chciałbyś pogadać. Może to być projekt, problem techniczny albo zwykła rozmowa o tym, co teraz buduję.",
+    "button": "Napisz do mnie"
+  },
+  "footer": {
+    "tagline": "Software engineer w TypeScript. Mieszkam w Białymstoku. Buduję rzeczy, których ludzie używają w poniedziałek rano.",
+    "page-heading": "Strona",
+    "contact-heading": "Kontakt",
+    "copyright": "© 2026 Aleksander Bołtryk",
+    "metadata": "boltryk.com / v.2026.05"
   }
 }
