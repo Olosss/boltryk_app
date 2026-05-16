@@ -35,7 +35,7 @@ Personal portfolio site for Aleksander Bołtryk. Deployed as a static export to 
 | Format check          | `pnpm format:check` |
 | Format write          | `pnpm format`       |
 | Typecheck             | `pnpm typecheck`    |
-| Full CI suite locally | `pnpm ci`           |
+| Full CI suite locally | `pnpm verify`       |
 
 ## Conventions
 

@@ -69,7 +69,7 @@ export default function card({ children }) {       // default export, no type, w
 - `pnpm format` — Prettier write
 - `pnpm format:check` — Prettier check
 - `pnpm typecheck` — `tsc --noEmit`
-- `pnpm ci` — full chain (lint + format:check + typecheck + build)
+- `pnpm verify` — full chain (lint + format:check + typecheck + build); named `verify` because `pnpm ci` is a reserved pnpm command
 
 ## Enforcement
 
